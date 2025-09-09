@@ -486,7 +486,7 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   imageContainer: {
-    height: 280,
+    height: screenWidth,
     position: 'relative',
     backgroundColor: '#f5f5f5',
     alignItems: 'center',
@@ -498,7 +498,7 @@ const styles = StyleSheet.create({
   },
   profileImage: {
     width: screenWidth,
-    height: 280,
+    height: screenWidth,
   },
   photoIndicator: {
     position: 'absolute',

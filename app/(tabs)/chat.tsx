@@ -19,9 +19,6 @@ export default function ChatScreen() {
               Messages
             </ThemedText>
           </View>
-          <TouchableOpacity style={[styles.searchButton, { backgroundColor: colors.surfaceVariant }]}>
-            <Ionicons name="search-outline" size={18} color={colors.textSecondary} />
-          </TouchableOpacity>
         </View>
 
         <View style={styles.content}>
@@ -77,13 +74,6 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 20,
     fontWeight: 'bold',
-  },
-  searchButton: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   content: {
     flex: 1,
